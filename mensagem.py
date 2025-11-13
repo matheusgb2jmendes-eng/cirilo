@@ -1,0 +1,1 @@
+print("três pratos de trigo para três tigres tristes")
